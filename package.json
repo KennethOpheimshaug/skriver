@@ -1,0 +1,9 @@
+{
+  "name": "skriver",
+  "private": true,
+  "type": "module",
+  "description": "Lettvekts Word-lignende Markdown-redigerer med git for boka",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

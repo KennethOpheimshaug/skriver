@@ -1,9 +1,7 @@
 # Skriver
 
-## Kort på norsk
-
 Skriver er et enkelt skriveprogram for bøker. Det ser ut og fungerer omtrent som Word, men lagrer teksten som rene Markdown-filer, én per kapittel.
-Versjonene dine lagres med git og kan sendes til GitHub rett fra programmet. Alt kjører lokalt på din egen maskin.
+Versjonene lagres med git og kan sendes til GitHub rett fra programmet.
 
 **Du trenger:** Windows, [Node.js](https://nodejs.org), git, og Edge eller Chrome.
 
